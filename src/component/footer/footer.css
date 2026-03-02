@@ -1,0 +1,26 @@
+.footer{
+    display: flex;
+    position: relative;
+}
+.ph{
+    width: 220px;
+    height: 180px;
+    position: absolute;
+    bottom: 40px;
+    left: 260px;
+
+}
+.ph2{
+    width: 220px;
+    height: 180px;
+    position: absolute;
+    bottom: 40px;
+    left: 490px;
+}
+.ph3{
+    width: 220px;
+    height: 180px;
+    position: absolute;
+    bottom: 40px;
+    left:  720px;
+}

@@ -1,0 +1,27 @@
+.header_container{
+    width: 750px;
+    height: 480px;
+    background-color: white;
+    margin-left: 220px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.logo{
+    margin-right: 300px;
+    color: #BA223B;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.navbar{
+    color: #BA223B;
+    font-size: 10px;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    gap: 40px;
+}
+.navbar:hover{
+    color: rgb(163, 56, 56);
+    cursor: all-scroll;
+}
